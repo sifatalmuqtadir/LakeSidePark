@@ -5,7 +5,8 @@ An interactive 2D animated scene built with C++, OpenGL and GLUT
 
 A peaceful park beside a lake, with a turning Ferris wheel, a boat crossing the water, lamp posts that glow when the sky turns grey, and rain that you can switch on and off.
 
-Show Image Show Image Show Image Show Image Show Image
+![Uploading demo.gif…]()
+
 
 <br> <img src="assets/demo.gif" alt="Lake Side Park animation demo" width="720">
 
